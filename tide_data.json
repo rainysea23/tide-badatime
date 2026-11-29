@@ -1,31 +1,12 @@
 {
-  "updated": "2026-11-29T20:29:29.083244+09:00",
+  "updated": "2026-11-30T04:55:20.867938+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 12.3,
+      "sea_temp": 11.8,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
-          {
-            "date": "11.29(일)",
-            "times": [
-              {
-                "when": "오전",
-                "weather": "구름많고한때비",
-                "wind_dir": "북서-북",
-                "wind_speed": "6-12",
-                "wave": "0.5-2.5"
-              },
-              {
-                "when": "오후",
-                "weather": "맑음",
-                "wind_dir": "남-남서",
-                "wind_speed": "4-10",
-                "wave": "0.5-1.5"
-              }
-            ]
-          },
           {
             "date": "11.30(월)",
             "times": [
@@ -72,7 +53,8 @@
             "비후갬",
             "차차흐려짐",
             "흐림",
-            "흐려져비"
+            "흐려져비",
+            ""
           ],
           [
             "파고",
@@ -80,49 +62,14 @@
             "1-2",
             "1-1",
             "1-3",
-            "1-3"
+            "1-3",
+            ""
           ]
         ],
         "hourly_labels": [],
         "hourly_data": {}
       },
       "tides": [
-        {
-          "day": 29,
-          "dow": "일",
-          "lunar": "10.21",
-          "tide_class": "12",
-          "flow_pct": 69,
-          "manjo": [
-            {
-              "time": "06:28",
-              "height": 522,
-              "diff": 402
-            },
-            {
-              "time": "19:15",
-              "height": 618,
-              "diff": 572
-            }
-          ],
-          "ganjo": [
-            {
-              "time": "01:06",
-              "height": 120,
-              "diff": -541
-            },
-            {
-              "time": "12:59",
-              "height": 46,
-              "diff": -476
-            }
-          ],
-          "sunrise_set": "07:2617:21",
-          "moonrise_set": "22:2311:50",
-          "moon_img": 21,
-          "weather_img": "//images.badatime.com/weather/13.png",
-          "month": 11
-        },
         {
           "day": 30,
           "dow": "월",
@@ -616,34 +563,51 @@
           "moon_img": 5,
           "weather_img": "",
           "month": 12
+        },
+        {
+          "day": 14,
+          "dow": "월",
+          "lunar": "11.6",
+          "tide_class": "12",
+          "flow_pct": 46,
+          "manjo": [
+            {
+              "time": "06:18",
+              "height": 492,
+              "diff": 337
+            },
+            {
+              "time": "18:49",
+              "height": 570,
+              "diff": 481
+            }
+          ],
+          "ganjo": [
+            {
+              "time": "00:48",
+              "height": 155,
+              "diff": -443
+            },
+            {
+              "time": "12:34",
+              "height": 89,
+              "diff": -403
+            }
+          ],
+          "sunrise_set": "07:3917:21",
+          "moonrise_set": "11:1221:57",
+          "moon_img": 6,
+          "weather_img": "",
+          "month": 12
         }
       ]
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": 13.5,
+      "sea_temp": 10.2,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
-          {
-            "date": "11.29(일)",
-            "times": [
-              {
-                "when": "오전",
-                "weather": "맑음",
-                "wind_dir": "북-북동",
-                "wind_speed": "5-12",
-                "wave": "0.5-2.0"
-              },
-              {
-                "when": "오후",
-                "weather": "맑음",
-                "wind_dir": "남서-서",
-                "wind_speed": "5-11",
-                "wave": "0.5-1.5"
-              }
-            ]
-          },
           {
             "date": "11.30(월)",
             "times": [
@@ -690,7 +654,8 @@
             "비후갬",
             "차차흐려짐",
             "흐림",
-            "흐려져비"
+            "흐려져비",
+            ""
           ],
           [
             "파고",
@@ -698,49 +663,14 @@
             "1-2",
             "1-1",
             "1-3",
-            "1-3"
+            "1-3",
+            ""
           ]
         ],
         "hourly_labels": [],
         "hourly_data": {}
       },
       "tides": [
-        {
-          "day": 29,
-          "dow": "일",
-          "lunar": "10.21",
-          "tide_class": "12",
-          "flow_pct": 70,
-          "manjo": [
-            {
-              "time": "07:37",
-              "height": 662,
-              "diff": 518
-            },
-            {
-              "time": "20:15",
-              "height": 763,
-              "diff": 706
-            }
-          ],
-          "ganjo": [
-            {
-              "time": "01:55",
-              "height": 144,
-              "diff": -657
-            },
-            {
-              "time": "13:51",
-              "height": 57,
-              "diff": -605
-            }
-          ],
-          "sunrise_set": "07:2817:18",
-          "moonrise_set": "22:2111:52",
-          "moon_img": 21,
-          "weather_img": "//images.badatime.com/weather/1.png",
-          "month": 11
-        },
         {
           "day": 30,
           "dow": "월",
@@ -1232,6 +1162,42 @@
           "sunrise_set": "07:4017:18",
           "moonrise_set": "10:4520:55",
           "moon_img": 5,
+          "weather_img": "",
+          "month": 12
+        },
+        {
+          "day": 14,
+          "dow": "월",
+          "lunar": "11.6",
+          "tide_class": "12",
+          "flow_pct": 49,
+          "manjo": [
+            {
+              "time": "07:17",
+              "height": 624,
+              "diff": 437
+            },
+            {
+              "time": "19:39",
+              "height": 711,
+              "diff": 605
+            }
+          ],
+          "ganjo": [
+            {
+              "time": "01:33",
+              "height": 187,
+              "diff": -541
+            },
+            {
+              "time": "13:24",
+              "height": 106,
+              "diff": -518
+            }
+          ],
+          "sunrise_set": "07:4117:18",
+          "moonrise_set": "11:1321:55",
+          "moon_img": 6,
           "weather_img": "",
           "month": 12
         }
