@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29T04:32:07.084129+09:00",
+  "updated": "2026-11-29T10:51:56.212896+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 12.1,
+      "sea_temp": null,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
@@ -14,8 +14,8 @@
                 "when": "오전",
                 "weather": "구름많고한때비",
                 "wind_dir": "북서-북",
-                "wind_speed": "6-15",
-                "wave": "1.0-3.0"
+                "wind_speed": "6-12",
+                "wave": "0.5-2.5"
               },
               {
                 "when": "오후",
@@ -44,26 +44,43 @@
                 "wave": "0.5-1.5"
               }
             ]
+          },
+          {
+            "date": "12.1(화)",
+            "times": [
+              {
+                "when": "오전",
+                "weather": "맑음",
+                "wind_dir": "서-북서",
+                "wind_speed": "4-9",
+                "wave": "0.5-1.5"
+              },
+              {
+                "when": "오후",
+                "weather": "맑음",
+                "wind_dir": "북-북동",
+                "wind_speed": "3-8",
+                "wave": "0.5-1.0"
+              }
+            ]
           }
         ],
         "extended": [
           [
             "날씨",
-            "맑음",
             "흐림",
             "맑음",
             "차차흐려짐",
             "흐림",
-            ""
+            "비"
           ],
           [
             "파고",
-            "1-2",
             "1-1",
             "1-1",
             "1-1",
             "1-2",
-            ""
+            "1-2"
           ]
         ],
         "hourly_labels": [],
@@ -350,7 +367,7 @@
           "sunrise_set": "07:3317:20",
           "moonrise_set": "04:5115:07",
           "moon_img": 28,
-          "weather_img": "",
+          "weather_img": "//images.badatime.com/weather/10.png",
           "month": 12
         },
         {
@@ -604,7 +621,7 @@
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": 10.3,
+      "sea_temp": 10.7,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
@@ -614,9 +631,9 @@
               {
                 "when": "오전",
                 "weather": "맑음",
-                "wind_dir": "북서-북",
-                "wind_speed": "6-14",
-                "wave": "1.0-2.5"
+                "wind_dir": "북-북동",
+                "wind_speed": "5-12",
+                "wave": "0.5-2.0"
               },
               {
                 "when": "오후",
@@ -645,26 +662,43 @@
                 "wave": "0.5-1.5"
               }
             ]
+          },
+          {
+            "date": "12.1(화)",
+            "times": [
+              {
+                "when": "오전",
+                "weather": "맑음",
+                "wind_dir": "북-북동",
+                "wind_speed": "3-7",
+                "wave": "0.5-1.5"
+              },
+              {
+                "when": "오후",
+                "weather": "맑음",
+                "wind_dir": "북-북동",
+                "wind_speed": "2-6",
+                "wave": "0.5-1.0"
+              }
+            ]
           }
         ],
         "extended": [
           [
             "날씨",
-            "맑음",
             "흐림",
             "맑음",
             "차차흐려짐",
             "흐림",
-            ""
+            "비"
           ],
           [
             "파고",
-            "1-2",
             "1-1",
             "1-1",
             "1-1",
             "1-2",
-            ""
+            "1-2"
           ]
         ],
         "hourly_labels": [],
@@ -951,7 +985,7 @@
           "sunrise_set": "07:3417:17",
           "moonrise_set": "04:5215:04",
           "moon_img": 28,
-          "weather_img": "",
+          "weather_img": "//images.badatime.com/weather/10.png",
           "month": 12
         },
         {
