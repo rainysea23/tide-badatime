@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07T00:14:21.770223+09:00",
+  "updated": "2026-12-07T08:54:43.919691+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 12.1,
+      "sea_temp": 11.7,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
@@ -31,17 +31,36 @@
             "times": [
               {
                 "when": "오전",
-                "weather": "흐리고비",
+                "weather": "흐리고가끔비",
                 "wind_dir": "북서-북",
                 "wind_speed": "5-12",
                 "wave": "0.5-2.0"
               },
               {
                 "when": "오후",
-                "weather": "흐림",
+                "weather": "흐리고한때비",
                 "wind_dir": "북서-북",
                 "wind_speed": "5-12",
                 "wave": "1.0-2.0"
+              }
+            ]
+          },
+          {
+            "date": "12.9(수)",
+            "times": [
+              {
+                "when": "오전",
+                "weather": "흐리고가끔비",
+                "wind_dir": "북-북동",
+                "wind_speed": "4-12",
+                "wave": "0.5-2.0"
+              },
+              {
+                "when": "오후",
+                "weather": "흐리고비",
+                "wind_dir": "북동-동",
+                "wind_speed": "4-11",
+                "wave": "0.5-1.5"
               }
             ]
           }
@@ -50,11 +69,10 @@
           [
             "날씨",
             "비",
-            "비",
             "흐림",
             "흐림",
             "흐림",
-            ""
+            "맑음"
           ],
           [
             "파고",
@@ -62,8 +80,7 @@
             "1-2",
             "1-2",
             "1-2",
-            "1-2",
-            ""
+            "1-3"
           ]
         ],
         "hourly_labels": [],
@@ -350,7 +367,7 @@
           "sunrise_set": "07:3917:21",
           "moonrise_set": "11:1221:57",
           "moon_img": 6,
-          "weather_img": "",
+          "weather_img": "//images.badatime.com/weather/1.png",
           "month": 12
         },
         {
@@ -604,7 +621,7 @@
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": 11.4,
+      "sea_temp": 11.5,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
@@ -620,7 +637,7 @@
               },
               {
                 "when": "오후",
-                "weather": "흐리고한때비",
+                "weather": "흐리고비",
                 "wind_dir": "북동-동",
                 "wind_speed": "5-10",
                 "wave": "0.5-1.5"
@@ -633,7 +650,7 @@
               {
                 "when": "오전",
                 "weather": "흐리고비",
-                "wind_dir": "북-북동",
+                "wind_dir": "북서-북",
                 "wind_speed": "5-12",
                 "wave": "0.5-2.0"
               },
@@ -645,17 +662,35 @@
                 "wave": "1.0-2.0"
               }
             ]
+          },
+          {
+            "date": "12.9(수)",
+            "times": [
+              {
+                "when": "오전",
+                "weather": "흐리고한때비",
+                "wind_dir": "북동-동",
+                "wind_speed": "5-11",
+                "wave": "0.5-1.5"
+              },
+              {
+                "when": "오후",
+                "weather": "흐리고비",
+                "wind_dir": "동-남동",
+                "wind_speed": "5-10",
+                "wave": "0.5-1.5"
+              }
+            ]
           }
         ],
         "extended": [
           [
             "날씨",
             "비",
-            "비",
             "흐림",
             "흐림",
             "흐림",
-            ""
+            "맑음"
           ],
           [
             "파고",
@@ -663,8 +698,7 @@
             "1-2",
             "1-2",
             "1-2",
-            "1-2",
-            ""
+            "1-3"
           ]
         ],
         "hourly_labels": [],
@@ -951,7 +985,7 @@
           "sunrise_set": "07:4117:18",
           "moonrise_set": "11:1321:55",
           "moon_img": 6,
-          "weather_img": "",
+          "weather_img": "//images.badatime.com/weather/1.png",
           "month": 12
         },
         {
