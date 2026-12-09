@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09T08:05:40.708542+09:00",
+  "updated": "2026-12-09T18:40:06.814840+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 11.7,
+      "sea_temp": 11.9,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
@@ -39,9 +39,9 @@
               {
                 "when": "오후",
                 "weather": "흐리고한때비",
-                "wind_dir": "동-남동",
-                "wind_speed": "4-8",
-                "wave": "0.5-1.0"
+                "wind_dir": "북서-북",
+                "wind_speed": "4-10",
+                "wave": "0.5-1.5"
               }
             ]
           },
@@ -58,9 +58,9 @@
               {
                 "when": "오후",
                 "weather": "구름많음",
-                "wind_dir": "북-북동",
-                "wind_speed": "5-11",
-                "wave": "0.5-1.5"
+                "wind_dir": "북서-북",
+                "wind_speed": "4-9",
+                "wave": "0.5-1.0"
               }
             ]
           }
@@ -69,18 +69,18 @@
           [
             "날씨",
             "구름많음",
-            "흐림",
-            "흐린후갬",
             "차차흐려짐",
-            "흐림"
+            "흐림",
+            "차차흐려짐",
+            "흐려져비"
           ],
           [
             "파고",
             "1-1",
             "1-2",
+            "1-4",
             "1-2",
-            "1-1",
-            "1-1"
+            "1-2"
           ]
         ],
         "hourly_labels": [],
@@ -259,7 +259,7 @@
           "sunrise_set": "07:3817:20",
           "moonrise_set": "10:4320:57",
           "moon_img": 5,
-          "weather_img": "//images.badatime.com/weather/4.png",
+          "weather_img": "//images.badatime.com/weather/6.png",
           "month": 12
         },
         {
@@ -295,7 +295,7 @@
           "sunrise_set": "07:3917:21",
           "moonrise_set": "11:1221:57",
           "moon_img": 6,
-          "weather_img": "//images.badatime.com/weather/5.png",
+          "weather_img": "//images.badatime.com/weather/4.png",
           "month": 12
         },
         {
@@ -367,7 +367,7 @@
           "sunrise_set": "07:4017:21",
           "moonrise_set": "12:0223:55",
           "moon_img": 8,
-          "weather_img": "//images.badatime.com/weather/4.png",
+          "weather_img": "//images.badatime.com/weather/7.png",
           "month": 12
         },
         {
@@ -621,7 +621,7 @@
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": null,
+      "sea_temp": 13.2,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
@@ -637,10 +637,10 @@
               },
               {
                 "when": "오후",
-                "weather": "흐리고비",
+                "weather": "흐리고가끔비",
                 "wind_dir": "동-남동",
-                "wind_speed": "4-10",
-                "wave": "0.5-1.5"
+                "wind_speed": "4-9",
+                "wave": "0.5-1.0"
               }
             ]
           },
@@ -649,15 +649,15 @@
             "times": [
               {
                 "when": "오전",
-                "weather": "흐리고가끔비",
+                "weather": "흐리고한때비",
                 "wind_dir": "동-남동",
-                "wind_speed": "4-9",
+                "wind_speed": "5-10",
                 "wave": "0.5-1.5"
               },
               {
                 "when": "오후",
-                "weather": "흐림",
-                "wind_dir": "북-북동",
+                "weather": "흐리고한때비",
+                "wind_dir": "북동-동",
                 "wind_speed": "5-10",
                 "wave": "0.5-1.5"
               }
@@ -669,14 +669,14 @@
               {
                 "when": "오전",
                 "weather": "구름많음",
-                "wind_dir": "북서-북",
+                "wind_dir": "북-북동",
                 "wind_speed": "5-10",
                 "wave": "0.5-1.5"
               },
               {
                 "when": "오후",
-                "weather": "구름많음",
-                "wind_dir": "북서-북",
+                "weather": "맑음",
+                "wind_dir": "북-북동",
                 "wind_speed": "4-8",
                 "wave": "0.5-1.0"
               }
@@ -687,18 +687,18 @@
           [
             "날씨",
             "구름많음",
-            "흐림",
-            "흐린후갬",
             "차차흐려짐",
-            "흐림"
+            "흐림",
+            "차차흐려짐",
+            "흐려져비"
           ],
           [
             "파고",
             "1-1",
             "1-2",
+            "1-4",
             "1-2",
-            "1-1",
-            "1-1"
+            "1-2"
           ]
         ],
         "hourly_labels": [],
@@ -877,7 +877,7 @@
           "sunrise_set": "07:4017:18",
           "moonrise_set": "10:4520:55",
           "moon_img": 5,
-          "weather_img": "//images.badatime.com/weather/4.png",
+          "weather_img": "//images.badatime.com/weather/6.png",
           "month": 12
         },
         {
@@ -913,7 +913,7 @@
           "sunrise_set": "07:4117:18",
           "moonrise_set": "11:1321:55",
           "moon_img": 6,
-          "weather_img": "//images.badatime.com/weather/5.png",
+          "weather_img": "//images.badatime.com/weather/4.png",
           "month": 12
         },
         {
@@ -985,7 +985,7 @@
           "sunrise_set": "07:4217:19",
           "moonrise_set": "12:0223:55",
           "moon_img": 8,
-          "weather_img": "//images.badatime.com/weather/4.png",
+          "weather_img": "//images.badatime.com/weather/7.png",
           "month": 12
         },
         {
