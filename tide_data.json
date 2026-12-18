@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:56:09.560574+09:00",
+  "updated": "2026-12-18T20:58:31.784265+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
@@ -69,10 +69,10 @@
           [
             "날씨",
             "구름많음",
-            "맑음",
-            "차차흐려짐",
+            "구름많음",
+            "흐린후갬",
             "흐림",
-            "구름많음"
+            "흐림"
           ],
           [
             "파고",
@@ -259,7 +259,7 @@
           "sunrise_set": "07:4417:24",
           "moonrise_set": "15:1605:34",
           "moon_img": 14,
-          "weather_img": "//images.badatime.com/weather/1.png",
+          "weather_img": "//images.badatime.com/weather/3.png",
           "month": 12
         },
         {
@@ -295,7 +295,7 @@
           "sunrise_set": "07:4417:24",
           "moonrise_set": "16:1506:48",
           "moon_img": 15,
-          "weather_img": "//images.badatime.com/weather/6.png",
+          "weather_img": "//images.badatime.com/weather/5.png",
           "month": 12
         },
         {
@@ -362,7 +362,7 @@
           "sunrise_set": "07:4517:26",
           "moonrise_set": "18:4308:55",
           "moon_img": 17,
-          "weather_img": "//images.badatime.com/weather/3.png",
+          "weather_img": "//images.badatime.com/weather/4.png",
           "month": 12
         },
         {
@@ -671,10 +671,10 @@
           [
             "날씨",
             "구름많음",
-            "맑음",
-            "차차흐려짐",
+            "구름많음",
+            "흐린후갬",
             "흐림",
-            "구름많음"
+            "흐림"
           ],
           [
             "파고",
@@ -861,7 +861,7 @@
           "sunrise_set": "07:4517:21",
           "moonrise_set": "15:1305:37",
           "moon_img": 14,
-          "weather_img": "//images.badatime.com/weather/1.png",
+          "weather_img": "//images.badatime.com/weather/3.png",
           "month": 12
         },
         {
@@ -897,7 +897,7 @@
           "sunrise_set": "07:4617:22",
           "moonrise_set": "16:1206:51",
           "moon_img": 15,
-          "weather_img": "//images.badatime.com/weather/6.png",
+          "weather_img": "//images.badatime.com/weather/5.png",
           "month": 12
         },
         {
@@ -958,7 +958,7 @@
           "sunrise_set": "07:4717:23",
           "moonrise_set": "18:4008:57",
           "moon_img": 17,
-          "weather_img": "//images.badatime.com/weather/3.png",
+          "weather_img": "//images.badatime.com/weather/4.png",
           "month": 12
         },
         {
