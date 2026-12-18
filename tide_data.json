@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T06:46:22.059977+09:00",
+  "updated": "2026-12-18T12:56:09.560574+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 10.8,
+      "sea_temp": null,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
@@ -605,7 +605,7 @@
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": 8.2,
+      "sea_temp": 9.7,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
@@ -659,7 +659,7 @@
               },
               {
                 "when": "오후",
-                "weather": "맑음",
+                "weather": "구름많음",
                 "wind_dir": "북동-동",
                 "wind_speed": "5-10",
                 "wave": "0.5-1.5"
