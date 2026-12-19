@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:52:27.208390+09:00",
+  "updated": "2026-12-19T20:29:13.109632+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
@@ -69,7 +69,7 @@
           [
             "날씨",
             "구름많음",
-            "흐린후갬",
+            "구름많음",
             "흐림",
             "흐림",
             "구름많음"
@@ -79,8 +79,8 @@
             "1-1",
             "1-1",
             "1-1",
-            "1-5",
-            "1-5"
+            "1-3",
+            "1-3"
           ]
         ],
         "hourly_labels": [],
@@ -259,7 +259,7 @@
           "sunrise_set": "07:4417:24",
           "moonrise_set": "16:1506:48",
           "moon_img": 15,
-          "weather_img": "//images.badatime.com/weather/5.png",
+          "weather_img": "//images.badatime.com/weather/3.png",
           "month": 12
         },
         {
@@ -671,7 +671,7 @@
           [
             "날씨",
             "구름많음",
-            "흐린후갬",
+            "구름많음",
             "흐림",
             "흐림",
             "구름많음"
@@ -681,8 +681,8 @@
             "1-1",
             "1-1",
             "1-1",
-            "1-5",
-            "1-5"
+            "1-3",
+            "1-3"
           ]
         ],
         "hourly_labels": [],
@@ -861,7 +861,7 @@
           "sunrise_set": "07:4617:22",
           "moonrise_set": "16:1206:51",
           "moon_img": 15,
-          "weather_img": "//images.badatime.com/weather/5.png",
+          "weather_img": "//images.badatime.com/weather/3.png",
           "month": 12
         },
         {
