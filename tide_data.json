@@ -1,31 +1,12 @@
 {
-  "updated": "2026-12-25T18:53:02.956311+09:00",
+  "updated": "2026-12-26T03:18:56.164218+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 9.2,
+      "sea_temp": null,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
-          {
-            "date": "12.25(금)",
-            "times": [
-              {
-                "when": "오전",
-                "weather": "흐림",
-                "wind_dir": "북-북동",
-                "wind_speed": "5-13",
-                "wave": "0.5-2.0"
-              },
-              {
-                "when": "오후",
-                "weather": "흐리고한때비/눈",
-                "wind_dir": "북서-북",
-                "wind_speed": "8-15",
-                "wave": "1.0-3.5"
-              }
-            ]
-          },
           {
             "date": "12.26(토)",
             "times": [
@@ -72,7 +53,8 @@
             "맑음",
             "구름많음",
             "흐림",
-            "구름많음"
+            "구름많음",
+            ""
           ],
           [
             "파고",
@@ -80,7 +62,8 @@
             "1-2",
             "1-2",
             "1-4",
-            "1-4"
+            "1-4",
+            ""
           ]
         ],
         "hourly_labels": [],
@@ -88,42 +71,11 @@
       },
       "tides": [
         {
-          "day": 25,
-          "dow": "금",
-          "lunar": "11.17",
-          "tide_class": "8",
-          "flow_pct": 96,
-          "manjo": [
-            {
-              "time": "03:58",
-              "height": 544,
-              "diff": 446
-            },
-            {
-              "time": "16:43",
-              "height": 674,
-              "diff": 684
-            }
-          ],
-          "ganjo": [
-            {
-              "time": "23:26",
-              "height": 81,
-              "diff": -593
-            }
-          ],
-          "sunrise_set": "07:4517:26",
-          "moonrise_set": "18:4308:55",
-          "moon_img": 17,
-          "weather_img": "//images.badatime.com/weather/4.png",
-          "month": 12
-        },
-        {
           "day": 26,
           "dow": "토",
           "lunar": "11.18",
           "tide_class": "9",
-          "flow_pct": 98,
+          "flow_pct": 93,
           "manjo": [
             {
               "time": "04:47",
@@ -148,7 +100,7 @@
           "dow": "일",
           "lunar": "11.19",
           "tide_class": "10",
-          "flow_pct": 92,
+          "flow_pct": 87,
           "manjo": [
             {
               "time": "05:37",
@@ -179,7 +131,7 @@
           "dow": "월",
           "lunar": "11.20",
           "tide_class": "11",
-          "flow_pct": 80,
+          "flow_pct": 76,
           "manjo": [
             {
               "time": "06:25",
@@ -215,7 +167,7 @@
           "dow": "화",
           "lunar": "11.21",
           "tide_class": "12",
-          "flow_pct": 60,
+          "flow_pct": 57,
           "manjo": [
             {
               "time": "07:15",
@@ -251,7 +203,7 @@
           "dow": "수",
           "lunar": "11.22",
           "tide_class": "13",
-          "flow_pct": 35,
+          "flow_pct": 33,
           "manjo": [
             {
               "time": "08:07",
@@ -287,7 +239,7 @@
           "dow": "목",
           "lunar": "11.23",
           "tide_class": "조금",
-          "flow_pct": 17,
+          "flow_pct": 16,
           "manjo": [
             {
               "time": "09:04",
@@ -323,7 +275,7 @@
           "dow": "금",
           "lunar": "11.24",
           "tide_class": "무시",
-          "flow_pct": 6,
+          "flow_pct": 5,
           "manjo": [
             {
               "time": "10:11",
@@ -426,7 +378,7 @@
           "dow": "월",
           "lunar": "11.27",
           "tide_class": "3",
-          "flow_pct": 12,
+          "flow_pct": 11,
           "manjo": [
             {
               "time": "00:48",
@@ -462,7 +414,7 @@
           "dow": "화",
           "lunar": "11.28",
           "tide_class": "4",
-          "flow_pct": 24,
+          "flow_pct": 23,
           "manjo": [
             {
               "time": "01:50",
@@ -498,7 +450,7 @@
           "dow": "수",
           "lunar": "11.29",
           "tide_class": "5",
-          "flow_pct": 36,
+          "flow_pct": 34,
           "manjo": [
             {
               "time": "02:38",
@@ -534,7 +486,7 @@
           "dow": "목",
           "lunar": "11.30",
           "tide_class": "6",
-          "flow_pct": 46,
+          "flow_pct": 44,
           "manjo": [
             {
               "time": "03:18",
@@ -570,7 +522,7 @@
           "dow": "금",
           "lunar": "12.1",
           "tide_class": "7",
-          "flow_pct": 54,
+          "flow_pct": 51,
           "manjo": [
             {
               "time": "03:53",
@@ -600,34 +552,51 @@
           "moon_img": 1,
           "weather_img": "",
           "month": 1
+        },
+        {
+          "day": 9,
+          "dow": "토",
+          "lunar": "12.2",
+          "tide_class": "8",
+          "flow_pct": 56,
+          "manjo": [
+            {
+              "time": "04:26",
+              "height": 516,
+              "diff": 377
+            },
+            {
+              "time": "16:58",
+              "height": 606,
+              "diff": 551
+            }
+          ],
+          "ganjo": [
+            {
+              "time": "10:45",
+              "height": 55,
+              "diff": -461
+            },
+            {
+              "time": "23:31",
+              "height": 125,
+              "diff": -481
+            }
+          ],
+          "sunrise_set": "07:4717:37",
+          "moonrise_set": "08:4518:50",
+          "moon_img": 2,
+          "weather_img": "",
+          "month": 1
         }
       ]
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": 10.7,
+      "sea_temp": 6.7,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
-          {
-            "date": "12.25(금)",
-            "times": [
-              {
-                "when": "오전",
-                "weather": "구름많음",
-                "wind_dir": "북서-북",
-                "wind_speed": "5-12",
-                "wave": "0.5-2.0"
-              },
-              {
-                "when": "오후",
-                "weather": "구름많고한때눈",
-                "wind_dir": "북서-북",
-                "wind_speed": "8-15",
-                "wave": "1.0-3.0"
-              }
-            ]
-          },
           {
             "date": "12.26(토)",
             "times": [
@@ -674,7 +643,8 @@
             "맑음",
             "구름많음",
             "흐림",
-            "구름많음"
+            "구름많음",
+            ""
           ],
           [
             "파고",
@@ -682,7 +652,8 @@
             "1-2",
             "1-2",
             "1-4",
-            "1-4"
+            "1-4",
+            ""
           ]
         ],
         "hourly_labels": [],
@@ -690,36 +661,11 @@
       },
       "tides": [
         {
-          "day": 25,
-          "dow": "금",
-          "lunar": "11.17",
-          "tide_class": "8",
-          "flow_pct": 97,
-          "manjo": [
-            {
-              "time": "05:09",
-              "height": 689,
-              "diff": 571
-            },
-            {
-              "time": "17:48",
-              "height": 832,
-              "diff": 840
-            }
-          ],
-          "ganjo": [],
-          "sunrise_set": "07:4717:23",
-          "moonrise_set": "18:4008:57",
-          "moon_img": 17,
-          "weather_img": "//images.badatime.com/weather/3.png",
-          "month": 12
-        },
-        {
           "day": 26,
           "dow": "토",
           "lunar": "11.18",
           "tide_class": "9",
-          "flow_pct": 99,
+          "flow_pct": 93,
           "manjo": [
             {
               "time": "05:58",
@@ -750,7 +696,7 @@
           "dow": "일",
           "lunar": "11.19",
           "tide_class": "10",
-          "flow_pct": 94,
+          "flow_pct": 88,
           "manjo": [
             {
               "time": "06:45",
@@ -781,7 +727,7 @@
           "dow": "월",
           "lunar": "11.20",
           "tide_class": "11",
-          "flow_pct": 82,
+          "flow_pct": 77,
           "manjo": [
             {
               "time": "07:31",
@@ -817,7 +763,7 @@
           "dow": "화",
           "lunar": "11.21",
           "tide_class": "12",
-          "flow_pct": 63,
+          "flow_pct": 59,
           "manjo": [
             {
               "time": "08:17",
@@ -853,7 +799,7 @@
           "dow": "수",
           "lunar": "11.22",
           "tide_class": "13",
-          "flow_pct": 38,
+          "flow_pct": 36,
           "manjo": [
             {
               "time": "09:05",
@@ -889,7 +835,7 @@
           "dow": "목",
           "lunar": "11.23",
           "tide_class": "조금",
-          "flow_pct": 19,
+          "flow_pct": 18,
           "manjo": [
             {
               "time": "09:59",
@@ -925,7 +871,7 @@
           "dow": "금",
           "lunar": "11.24",
           "tide_class": "무시",
-          "flow_pct": 7,
+          "flow_pct": 6,
           "manjo": [
             {
               "time": "11:04",
@@ -1028,7 +974,7 @@
           "dow": "월",
           "lunar": "11.27",
           "tide_class": "3",
-          "flow_pct": 12,
+          "flow_pct": 11,
           "manjo": [
             {
               "time": "01:46",
@@ -1064,7 +1010,7 @@
           "dow": "화",
           "lunar": "11.28",
           "tide_class": "4",
-          "flow_pct": 24,
+          "flow_pct": 23,
           "manjo": [
             {
               "time": "02:49",
@@ -1100,7 +1046,7 @@
           "dow": "수",
           "lunar": "11.29",
           "tide_class": "5",
-          "flow_pct": 36,
+          "flow_pct": 34,
           "manjo": [
             {
               "time": "03:39",
@@ -1136,7 +1082,7 @@
           "dow": "목",
           "lunar": "11.30",
           "tide_class": "6",
-          "flow_pct": 46,
+          "flow_pct": 43,
           "manjo": [
             {
               "time": "04:20",
@@ -1172,7 +1118,7 @@
           "dow": "금",
           "lunar": "12.1",
           "tide_class": "7",
-          "flow_pct": 54,
+          "flow_pct": 51,
           "manjo": [
             {
               "time": "04:56",
@@ -1200,6 +1146,37 @@
           "sunrise_set": "07:4917:34",
           "moonrise_set": "08:1117:48",
           "moon_img": 1,
+          "weather_img": "",
+          "month": 1
+        },
+        {
+          "day": 9,
+          "dow": "토",
+          "lunar": "12.2",
+          "tide_class": "8",
+          "flow_pct": 56,
+          "manjo": [
+            {
+              "time": "05:29",
+              "height": 649,
+              "diff": 482
+            },
+            {
+              "time": "17:55",
+              "height": 743,
+              "diff": 673
+            }
+          ],
+          "ganjo": [
+            {
+              "time": "11:36",
+              "height": 70,
+              "diff": -579
+            }
+          ],
+          "sunrise_set": "07:4917:35",
+          "moonrise_set": "08:4618:48",
+          "moon_img": 2,
           "weather_img": "",
           "month": 1
         }
