@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T06:43:42.223145+09:00",
+  "updated": "2026-12-30T13:56:28.876381+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 7.8,
+      "sea_temp": 7.3,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
@@ -295,7 +295,7 @@
           "sunrise_set": "07:4717:33",
           "moonrise_set": "04:4714:20",
           "moon_img": 27,
-          "weather_img": "/img/icon/6.png",
+          "weather_img": "/img/icon/5.png",
           "month": 1
         },
         {
@@ -439,7 +439,7 @@
           "sunrise_set": "07:4817:36",
           "moonrise_set": "08:0917:51",
           "moon_img": 1,
-          "weather_img": "/img/icon/5.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -949,7 +949,7 @@
           "sunrise_set": "07:4917:31",
           "moonrise_set": "05:4915:02",
           "moon_img": 28,
-          "weather_img": "/img/icon/5.png",
+          "weather_img": "/img/icon/6.png",
           "month": 1
         },
         {
@@ -1057,7 +1057,7 @@
           "sunrise_set": "07:4917:34",
           "moonrise_set": "08:1117:48",
           "moon_img": 1,
-          "weather_img": "/img/icon/3.png",
+          "weather_img": "/img/icon/5.png",
           "month": 1
         },
         {
