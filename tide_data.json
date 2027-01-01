@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T06:11:25.210290+09:00",
+  "updated": "2027-01-01T14:22:51.120218+09:00",
   "locations": {
     "내파수도": {
       "location_id": 1443,
-      "sea_temp": 7.3,
+      "sea_temp": 6.8,
       "sea_weather": {
         "area": "충남남부앞바다",
         "daily": [
@@ -223,7 +223,7 @@
           "sunrise_set": "07:4717:33",
           "moonrise_set": "04:4714:20",
           "moon_img": 27,
-          "weather_img": "/img/icon/4.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -259,7 +259,7 @@
           "sunrise_set": "07:4817:34",
           "moonrise_set": "05:4615:05",
           "moon_img": 28,
-          "weather_img": "/img/icon/5.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -331,7 +331,7 @@
           "sunrise_set": "07:4817:35",
           "moonrise_set": "07:2816:52",
           "moon_img": 30,
-          "weather_img": "/img/icon/5.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -367,7 +367,7 @@
           "sunrise_set": "07:4817:36",
           "moonrise_set": "08:0917:51",
           "moon_img": 1,
-          "weather_img": "/img/icon/6.png",
+          "weather_img": "/img/icon/1.png",
           "month": 1
         },
         {
@@ -434,7 +434,7 @@
           "sunrise_set": "07:4717:38",
           "moonrise_set": "09:1519:50",
           "moon_img": 3,
-          "weather_img": "/img/icon/2.png",
+          "weather_img": "/img/icon/1.png",
           "month": 1
         },
         {
@@ -621,7 +621,7 @@
     },
     "자월도": {
       "location_id": 377,
-      "sea_temp": 5.2,
+      "sea_temp": 4.6,
       "sea_weather": {
         "area": "인천·경기남부앞바다",
         "daily": [
@@ -639,8 +639,8 @@
                 "when": "오후",
                 "weather": "구름많고한때눈",
                 "wind_dir": "북서-북",
-                "wind_speed": "7-15",
-                "wave": "1.0-3.5"
+                "wind_speed": "8-15",
+                "wave": "1.0-3.0"
               }
             ]
           },
@@ -877,7 +877,7 @@
           "sunrise_set": "07:4917:31",
           "moonrise_set": "05:4915:02",
           "moon_img": 28,
-          "weather_img": "/img/icon/5.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -949,7 +949,7 @@
           "sunrise_set": "07:4917:33",
           "moonrise_set": "07:3116:49",
           "moon_img": 30,
-          "weather_img": "/img/icon/5.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -985,7 +985,7 @@
           "sunrise_set": "07:4917:34",
           "moonrise_set": "08:1117:48",
           "moon_img": 1,
-          "weather_img": "/img/icon/4.png",
+          "weather_img": "/img/icon/3.png",
           "month": 1
         },
         {
@@ -1052,7 +1052,7 @@
           "sunrise_set": "07:4917:36",
           "moonrise_set": "09:1719:49",
           "moon_img": 3,
-          "weather_img": "/img/icon/3.png",
+          "weather_img": "/img/icon/1.png",
           "month": 1
         },
         {
